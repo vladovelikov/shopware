@@ -109,7 +109,7 @@ class HtmlSanitizer implements ResetInterface
             }
         }
 
-        if (!$override) {
+        if (!$override && $field !== null) {
             $sets = $this->fieldSets[$field]['sets'] ?? ['basic'];
 
             foreach ($sets as $set) {

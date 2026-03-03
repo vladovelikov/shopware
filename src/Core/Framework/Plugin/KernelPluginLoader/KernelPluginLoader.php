@@ -21,7 +21,7 @@ use Symfony\Component\HttpKernel\Bundle\Bundle;
 abstract class KernelPluginLoader extends Bundle
 {
     /**
-     * @var array<int, PluginInfo>
+     * @var list<PluginInfo>
      */
     protected array $pluginInfos = [];
 
